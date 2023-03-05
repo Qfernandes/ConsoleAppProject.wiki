@@ -1,5 +1,6 @@
 # Description
-Enter Description
+This is a Distance Converter where the user can convert their distance from and to miles, feet and metres
+
 # UML Design
 I designed an BMI activity diagram as shown below.
 ## UML Design
@@ -58,8 +59,10 @@ I designed an BMI activity diagram as shown below.
 
 
 # Evaluation
-1.
-2.
-3.
-4.
-5.
+Overall I believe I done very well in my app 1- distance converter as I fulfilled the requirements, I can use 6 conversions to convert from and two miles, feet and metres. I've used choices so users can select which unit they can convert from and to distance. I've generalised the Conversion Methods so there is no duplication of code. Moreover, all my calculations work even though I faced a lot of issues. I faced a lot of issues especially indentation, syntax and code when generalising the method, but eventually I overcame these issues and my app is functional.
+
+Improvement I can make is to add a quit to stop the program
+Second Improvement I could do next time is to add a confirmation message
+Third improvement is to add a web user interface
+Fourth Improvement is to use unit testing
+I recommend to add a class diagram on visual studio code
