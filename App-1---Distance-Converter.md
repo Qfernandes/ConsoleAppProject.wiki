@@ -14,7 +14,7 @@ Insert Pic
 ## Entering an Invalid Choice
 # Testing
 ## Black Box Testing
-|   |   |   |   |   |
+| 1  |   |   |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
