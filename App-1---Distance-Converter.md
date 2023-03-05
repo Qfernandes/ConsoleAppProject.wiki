@@ -49,8 +49,6 @@ I designed an BMI activity diagram as shown below.
 
 
 ## Invalid Black Box Testing
-# Testing
-## Black Box Testing
 
 | Test No  | Proposed Test  | Data Entered  |  Expected Result |  Actual Result |
 |---|---|---|---|---|
