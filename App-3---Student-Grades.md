@@ -1,5 +1,5 @@
 # Description
-This Student Grades App allow teachers to input, calculate and output 10 student marks. It can convert the marks to grade. 
+This Student Grades App allow a tutor to input, calculate and output 10 student marks. It can convert the marks to grade. 
 It can find the mean, minimum and maximum based on the students marks.
 
 # UML Design
@@ -12,15 +12,17 @@ I designed an Student Grades activity diagram as shown below.
 ## Application Choice & Program Choice
 
 ## Input Student Marks
-User can enter weight in stones and pound, height in feet and inches and calculates the BMI and outputs the BAME message
+User can input marks for all 10 students including Nick, Sam, Desmond, Kate, Holly, Donna, Frohu, Sha, Melria, Tika.
 
 
 ## Output Student Marks & Grade
-User can enter weight in kilograms, height in metres and calculates the BMI and outputs the BAME message
+User can output marks for all 10 students
 
 ## Mean, Minimum, Maximum
+Based on the marks inputted for all 10 students, it will calculate the mean, minimum and maximum.
 
 ## Grade Profile
+Displays the grade for all 10 students.
 
 ## Invalid Choice
 
