@@ -45,14 +45,13 @@ Displays the grade for all 10 students.
 ## Black Box Testing
 | Test No  | Proposed Test  | Data Entered  |  Expected Result |  Actual Result |
 |---|---|---|---|---|
-|  1 | Unit Choice  | 1  | Imperial Unit should run  |  Imperial Unit runs |
-|  2 | Unit Choice  | 2  | Metric Unit should run  |  Metric Unit runs |
-|  3 | Imperial Unit- Enter weight in pounds and stones  | Stones = 15 Pounds = 5         (Stones * 14) + Pound = 215 pounds |  pounds = 215 | 215 |
-|  4 | Imperial Unit- Enter height in feet and inches  | Feet = 3 Inches 1                (Feet * 12) + Inches = 37 inches |  inches= 37| 37|
-|  5 | Imperial Unit- BMI  | Pounds = 215 Inches = 37 |  BMI = 110.40 | 110.40 |
-|  6 | Metric Unit- Enter weight in kilograms  | Kilogram=90 |  Kilogram=90 | 90 |
-|  7 | Metric Unit- Enter height in metres| metres = 2 |  metres = 2 | 2 |
-|  8 | Metric Unit- BMI  | Weight= 90 Height= 2|  BMI = 22.5 | 22.5 |
+|  1 | Application choice  | 3  | Student Grades should run  |  Student Grades runs |
+|  2 | Program Choice  | 1 = Input Student Marks   2 = Output Student Marks  3 = Output Statistics  4 = Grade Profile  |  All 4 choices should run  |   Runs efficiently|
+|  3 | Input Student Marks  | 22 |  Should accept 22 as integer | Mark accepted |
+|  4 | Output Student Name & Marks  | Donna = 34  | Should output each student Name and their Marks| Outputs Student names and marks |
+|  5 | Calculate Stats - Mean  | Mean = Total/ StudLength (90+54+12+65+22+22+20+23+20+22)/10 = 35   |  Mean = 35 | 35 |
+|  6 | Calculate Stats - Minimum & Maximum  | Marks= 90,54,12, 65,22,22,20,23,20,22  |  Min=12  Max = 90 | Min=12  Max = 90 |
+|  7 | Grade Profile- output percentage | Marks= 90,54,12, 65,22,22,20,23,20,22 == 1 count 10% | 1 count 10% | Outputs it |
 
 
 ## Invalid Black Box Testing
