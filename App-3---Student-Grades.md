@@ -5,29 +5,40 @@ It can find the mean, minimum and maximum based on the students marks.
 # UML Design
 I designed an Student Grades activity diagram as shown below.
 ## Activity Diagram
+![Student Grade activity diagram](https://user-images.githubusercontent.com/114498791/225773379-7673d073-b55a-4d31-9fd5-a53a8d7a3c10.PNG)
+
 
 ## Class Diagram
+![class diagram](https://user-images.githubusercontent.com/114498791/225773430-ccab722f-7b7b-4804-879e-f700b64a9b72.PNG)
 
 # Screenshots of the Student Grades App
 ## Application Choice & Program Choice
 
 ## Input Student Marks
 User can input marks for all 10 students including Nick, Sam, Desmond, Kate, Holly, Donna, Frohu, Sha, Melria, Tika.
+![input student mark test 1](https://user-images.githubusercontent.com/114498791/225772030-400883fa-48c9-44fd-95fb-2ae556b3b095.PNG)
 
 
 ## Output Student Marks & Grade
 User can output marks for all 10 students
+![test 2 output student marks](https://user-images.githubusercontent.com/114498791/225772314-72c49a5c-2329-4981-b501-bcd404f437c2.PNG)
+![test 3 total number of students](https://user-images.githubusercontent.com/114498791/225772343-4da46fe0-bbcb-4f62-a315-542e98bb3fd0.PNG)
 
 ## Mean, Minimum, Maximum
-Based on the marks inputted for all 10 students, it will calculate the mean, minimum and maximum.
+
+Based on the marks inputted for all 10 students, it will calculate the mean, minimum and maximum
+![test 4 student mean minimum and maximum](https://user-images.githubusercontent.com/114498791/225772367-75e997ac-582c-4861-a30a-cb568fd22207.PNG)
 
 ## Grade Profile
 Displays the grade for all 10 students.
+![test 5 Grade Profile Output](https://user-images.githubusercontent.com/114498791/225772391-7cad1dc9-4856-43a3-9549-6d2cb8b9847e.PNG)
 
 ## Invalid Choice
+![Student Grade invalid choice](https://user-images.githubusercontent.com/114498791/225772429-00e45fed-18bf-45f8-b401-4a825cd4b0c7.PNG)
 
 
 ## Invalid Output
+![Student Grade invalid output](https://user-images.githubusercontent.com/114498791/225772415-3a457dc9-07a9-4229-aea0-861cf26ff6f9.PNG)
 
 
 # Testing
