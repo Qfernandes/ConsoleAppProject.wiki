@@ -9,7 +9,7 @@ I designed an Student Grades Activity Diagram as shown below.
 
 
 ## Class Diagram
-I designed an Class Diagram as shown below.
+I designed a Class Diagram as shown below.
 ![class diagram](https://user-images.githubusercontent.com/114498791/225916516-7947e912-d814-4d07-88f1-90f218284745.PNG)
 
 # Screenshots of the Student Grades App
