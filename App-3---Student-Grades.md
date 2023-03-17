@@ -63,6 +63,19 @@ Displays the grade for all 10 students.
 |  2 | Invalid Distance  | 1d  | output error message  |  error message is displayed |
 
 # Evaluation
-Overall, I believe I done well in my app 2 as well because since I gained knowledge from my first app, I was able to use that knowledge for this app, I feel I had more confidence of doing this app and didn't get much error such as indentation error and syntax error. I fulfilled the requirements as I created a choice for the user to select either imperial unit or metric unit, and I can ask the user to enter their  weight and height in both imperial and metric units. What I especially done well is for the Imperial Unit, I converted the stones into pounds for weight and converted the feet into inches, so it could calculate their BMI. Based on their BMI, it will indicate their BMI. Both units can output the BAME message to inform the user.
+In my opinion, I achieved completing the Student App Grade because I was able to fulfill the requirements, as my app can able to input, output marks for all students, Calculate and output the mean, minimum and maximum. 
 
-First Improvement to add a unit testing, also a quit to stop the program e.g. choice 3 would be to quit the program. Add a confirmation message would be my next improvement. Also, to add a web user interface. 
+Also, can output the grade profile of how many students have the same grades with percentage. 
+
+During the implementation of the app, I encountered issues. 
+I encountered issuse of calculating the Mean as it couldn't count how many students listed, then I used "length" which eventually worked. 
+
+I also encountered issues, I missed out on adding semi colons at the end of the code line. 
+
+I also had problems of running the code as I had similar variables name  which made my code hard to read, so I had to rename my variables  e.g. Minimum to MinimumSM. 
+
+Even better if to add a quit choice so users can quit the app.
+Add a web page for my app
+Add Pie Chart 
+
+In conclusion,  I believe I done well and would aim to take these improvements for App 4.
