@@ -12,7 +12,6 @@ I designed an Student Grades activity diagram as shown below.
 ![class diagram](https://user-images.githubusercontent.com/114498791/225773430-ccab722f-7b7b-4804-879e-f700b64a9b72.PNG)
 
 # Screenshots of the Student Grades App
-## Application Choice & Program Choice
 
 ## Input Student Marks
 User can input marks for all 10 students including Nick, Sam, Desmond, Kate, Holly, Donna, Frohu, Sha, Melria, Tika.
