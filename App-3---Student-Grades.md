@@ -60,7 +60,7 @@ Displays the grade for all 10 students.
 | Test No  | Proposed Test  | Data Entered  |  Expected Result |  Actual Result |
 |---|---|---|---|---|
 |  1 | Invalid Choice  | 5  | output error message  |  error message is displayed |
-|  2 | Invalid Distance  | 1d  | output error message  |  error message is displayed |
+|  2 | Invalid Student Mark  | y  | output error message  |  error message is displayed |
 
 # Evaluation
 In my opinion, I achieved completing the Student App Grade because I was able to fulfill the requirements, as my app can able to input, output marks for all students, Calculate and output the mean, minimum and maximum. 
