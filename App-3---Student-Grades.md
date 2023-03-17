@@ -3,13 +3,14 @@ This Student Grades App allow a tutor to input, calculate and output 10 student 
 It can find the mean, minimum and maximum based on the students marks.
 
 # UML Design
-I designed an Student Grades activity diagram as shown below.
+I designed an Student Grades Activity Diagram as shown below.
 ## Activity Diagram
 ![Student Grade activity diagram](https://user-images.githubusercontent.com/114498791/225773379-7673d073-b55a-4d31-9fd5-a53a8d7a3c10.PNG)
 
 
 ## Class Diagram
-![class diagram](https://user-images.githubusercontent.com/114498791/225773430-ccab722f-7b7b-4804-879e-f700b64a9b72.PNG)
+I designed an Class Diagram as shown below.
+![class diagram](https://user-images.githubusercontent.com/114498791/225916516-7947e912-d814-4d07-88f1-90f218284745.PNG)
 
 # Screenshots of the Student Grades App
 
@@ -50,7 +51,7 @@ Displays the grade for all 10 students.
 |  4 | Output Student Name & Marks  | Donna = 34  | Should output each student Name and their Marks| Outputs Student names and marks |
 |  5 | Calculate Stats - Mean  | Mean = Total/ StudLength (90+54+12+65+22+22+20+23+20+22)/10 = 35   |  Mean = 35 | 35 |
 |  6 | Calculate Stats - Minimum & Maximum  | Marks= 90,54,12, 65,22,22,20,23,20,22  |  Min=12  Max = 90 | Min=12  Max = 90 |
-|  7 | Grade Profile- output percentage | Marks= 90,54,12, 65,22,22,20,23,20,22 == 1 count 10% | 1 count 10% | Outputs it |
+|  7 | Grade Profile- output percentage | Marks= 90,54,12, 65,22,22,20,23,20,22 == 1 count 10% | 1 count 10% | Outputs it correctly |
 
 
 ## Invalid Black Box Testing
@@ -70,10 +71,14 @@ I encountered issuse of calculating the Mean as it couldn't count how many stude
 
 I also encountered issues, I missed out on adding semi colons at the end of the code line. 
 
-I also had problems of running the code as I had similar variables name  which made my code hard to read, so I had to rename my variables  e.g. Minimum to MinimumSM. 
+I also had problems of running the code as I had similar variables name  which made my code hard to read, so I had to rename my variables  e.g. Minimum to MinimumSM.
 
-Even better if to add a quit choice so users can quit the app.
-Add a web page for my app
-Add Pie Chart 
+Throughout this app project, I gained a lot of knowledge as well as skills such as problem solving, as I encountered many issues that I eventually overcame. Gained a lot of self confidence, was able to code in my independent and dealing with some issues. 
+
+Even better if is to make a table for listing all the students with their marks.
+Add a quit choice so users can quit the app.
+Add a web page for my app.
+Add a Pie chart.
+Do Unit Testing.
 
 In conclusion,  I believe I done well and would aim to take these improvements for App 4.
