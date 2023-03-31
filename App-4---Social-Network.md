@@ -1,3 +1,12 @@
+
+![display2](https://user-images.githubusercontent.com/114498791/229030690-d1778d2c-a076-4558-9423-760f5c5927d8.PNG)
+![display1](https://user-images.githubusercontent.com/114498791/229030731-a5136732-e5e9-49ba-84af-7b9fa6caf10c.PNG)
+![messagepost](https://user-images.githubusercontent.com/114498791/229030760-f7b55dc8-2c61-46cc-9a5f-f23d7d06cca8.PNG)
+![postimage](https://user-images.githubusercontent.com/114498791/229030790-7a6d99c8-8e6f-4f94-b135-29a0827afe62.PNG)
+
+
+
+
 # Description
 This Social Network App will allow users to post messages and photos. Will able to like, comment and display a particular post what the user asks.
 
