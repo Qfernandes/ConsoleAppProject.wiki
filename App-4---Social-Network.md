@@ -7,10 +7,6 @@ I designed a Social Network Case Diagram and Class Diagram as shown below.
 <img width="495" alt="case diagram social media" src="https://user-images.githubusercontent.com/114498791/228843504-beb0a893-f13c-4373-a7eb-5dadeca83ce2.PNG">
 
 
-## Class Diagram
-I designed a Class Diagram as shown below.
-![class diagram](https://user-images.githubusercontent.com/114498791/225916516-7947e912-d814-4d07-88f1-90f218284745.PNG)
-
 # Test for the Social Network App
 
 ## Add a Message Post to the list of posts
