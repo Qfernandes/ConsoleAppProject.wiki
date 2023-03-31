@@ -1,17 +1,8 @@
-
-![display2](https://user-images.githubusercontent.com/114498791/229030690-d1778d2c-a076-4558-9423-760f5c5927d8.PNG)
-![display1](https://user-images.githubusercontent.com/114498791/229030731-a5136732-e5e9-49ba-84af-7b9fa6caf10c.PNG)
-![messagepost](https://user-images.githubusercontent.com/114498791/229030760-f7b55dc8-2c61-46cc-9a5f-f23d7d06cca8.PNG)
-![postimage](https://user-images.githubusercontent.com/114498791/229030790-7a6d99c8-8e6f-4f94-b135-29a0827afe62.PNG)
-
-
-
-
 # Description
-This Social Network App will allow users to post messages and photos. Will able to like, comment and display a particular post what the user asks.
+This Social Network App will allow users to post pictures with a caption and  post messages. Also, has the option to display all added posts with their details.
 
 # UML Design
-I designed an Social Network Case Diagram as shown below.
+I designed a Social Network Case Diagram and Class Diagram as shown below.
 ## Case Diagram
 <img width="495" alt="case diagram social media" src="https://user-images.githubusercontent.com/114498791/228843504-beb0a893-f13c-4373-a7eb-5dadeca83ce2.PNG">
 
@@ -22,38 +13,31 @@ I designed a Class Diagram as shown below.
 
 # Screenshots of the Social Network App
 
-## like and unlike a post
-## add comment
-## remove a particular post
-## display all posts of a particular author
-## use inheritence for all posts
-## dispaly all the posts with likes
-## add a photo to the list of posts
-## add a message posts to the list of posts
+## Add a Message Post to the list of posts
+## Add a Photo Post to the list of posts
+## Display Posts
+## use Inheritence for all posts
 
+
+![display2](https://user-images.githubusercontent.com/114498791/229030690-d1778d2c-a076-4558-9423-760f5c5927d8.PNG)
+![display1](https://user-images.githubusercontent.com/114498791/229030731-a5136732-e5e9-49ba-84af-7b9fa6caf10c.PNG)
+![messagepost](https://user-images.githubusercontent.com/114498791/229030760-f7b55dc8-2c61-46cc-9a5f-f23d7d06cca8.PNG)
+![postimage](https://user-images.githubusercontent.com/114498791/229030790-7a6d99c8-8e6f-4f94-b135-29a0827afe62.PNG)
 
 
 # Testing
 ## Black Box Testing
 | Test No  | Proposed Test  | Data Entered  |  Expected Result |  Actual Result |
 |---|---|---|---|---|
-|  1 | Application choice  | 3  | Student Grades should run  |  Student Grades runs |
-|  2 | Program Choice  | 1 = Input Student Marks   2 = Output Student Marks  3 = Output Statistics  4 = Grade Profile  |  All 4 choices should run  |   Runs efficiently|
-|  3 | Input Student Marks  | 22 |  Should accept 22 as integer | Mark accepted |
-|  4 | Output Student Name & Marks  | Donna = 34  | Should output each student Name and their Marks| Outputs Student names and marks |
-|  5 | Calculate Stats - Mean  | Mean = Total/ StudLength (90+54+12+65+22+22+20+23+20+22)/10 = 35   |  Mean = 35 | 35 |
-|  6 | Calculate Stats - Minimum & Maximum  | Marks= 90,54,12, 65,22,22,20,23,20,22  |  Min=12  Max = 90 | Min=12  Max = 90 |
-|  7 | Grade Profile- output percentage | Marks= 90,54,12, 65,22,22,20,23,20,22 == 1 count 10% | 1 count 10% | Outputs it correctly |
-
-
-## Invalid Black Box Testing
-
-| Test No  | Proposed Test  | Data Entered  |  Expected Result |  Actual Result |
-|---|---|---|---|---|
-|  1 | Invalid Choice  | 5  | output error message  |  error message is displayed |
-|  2 | Invalid Student Mark  | y  | output error message  |  error message is displayed |
+|  1 | Application choice  | 4  | Social Network should run  |  Social Network runs |
+|  2 | Program Choice  | 1 = Post Images   2 = Message Post  3 = Display All    |  All choices should run  |   Runs efficiently|
+|  3 | Post Images  | name: josephine, caption: hello, filename: jpg   |  Should ask the user to enter their name, caption and filename, and should output details | Accepted |
+|  4 | Post Message  | Message = I love travelling  | Should ask the user to enter their message, and should output details.| Accepted |
+|  5 | Display All Posts  | N\A   |  Should display all posts | Accepted |
 
 # Evaluation
+
+
 In my opinion, I achieved completing the Student App Grade because I was able to fulfill the requirements, as my app can able to input, output marks for all students, Calculate and output the mean, minimum and maximum. 
 
 Also, can output the grade profile of how many students have the same grades with percentage. 
